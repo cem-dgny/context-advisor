@@ -1,0 +1,21 @@
+{
+  "name": "cem-dgny",
+  "owner": {
+    "name": "cem-dgny"
+  },
+  "metadata": {
+    "description": "Plugins by cem-dgny for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "context-advisor",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "A band above the prompt that tells you when to keep going or /compact, based on prompt-caching economics.",
+      "category": "productivity",
+      "author": {
+        "name": "cem-dgny"
+      }
+    }
+  ]
+}
